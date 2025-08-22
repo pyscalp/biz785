@@ -1,0 +1,26 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: #1F2937; /* neutral-dark */
+  background-color: #F9FAFB; /* neutral-DEFAULT */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Merriweather', serif;
+}
+
+/* Custom active link style for NavLink */
+.nav-link.active {
+  @apply text-primary-dark font-semibold;
+}
+
+.nav-link {
+  @apply text-neutral-dark hover:text-primary transition-colors duration-200;
+}
